@@ -71,10 +71,10 @@ Prefer the status at point, otherwise return the first status on the line."
   ;; Use semantic faces so status colors follow the active theme.
   (hl-todo-keyword-faces
    '(("IDEA"    . warning)
-     ("TODO"    . warning)
-     ("NEXT"    . error)
+     ("TODO"    . font-lock-number-face)
+     ("NEXT"    . font-lock-escape-face)
      ("READING" . font-lock-keyword-face)
-     ("STARTED" . font-lock-keyword-face)
+     ("STARTED" . font-lock-function-name-face)
      ("WAIT"    . font-lock-constant-face)
      ("DONE"    . success))))
 
