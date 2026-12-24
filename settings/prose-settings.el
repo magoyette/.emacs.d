@@ -72,8 +72,8 @@ Prefer the status at point, otherwise return the first status on the line."
   (hl-todo-keyword-faces
    '(("IDEA"    . warning)
      ("TODO"    . font-lock-number-face)
-     ("NEXT"    . font-lock-escape-face)
-     ("READING" . font-lock-keyword-face)
+     ("NEXT"    . font-lock-keyword-face)
+     ("READING" . font-lock-function-name-face)
      ("STARTED" . font-lock-function-name-face)
      ("WAIT"    . font-lock-constant-face)
      ("DONE"    . success))))
