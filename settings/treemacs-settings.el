@@ -11,7 +11,9 @@
         ("C-c t f" . treemacs-find-file)
         ("C-c t T" . treemacs-find-tag)
         ("C-c t p" . treemacs-projectile)
-        ("C-c t e" . treemacs-edit-workspaces)))
+        ("C-c t e" . treemacs-edit-workspaces))
+  :config
+  (treemacs-filewatch-mode t))
 
 (use-package treemacs-projectile
   :after treemacs projectile)
