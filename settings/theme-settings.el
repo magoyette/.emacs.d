@@ -10,6 +10,9 @@
 ;; Highlight the line of the cursor
 (global-hl-line-mode +1)
 
+;; Allows to disable highlight of the current line with dir locals
+(put 'global-hl-line-mode 'safe-local-variable #'booleanp)
+
 ;; Display column number in mode line
 (setq column-number-mode t)
 
