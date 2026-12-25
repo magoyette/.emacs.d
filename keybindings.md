@@ -211,12 +211,6 @@
 | C-c o b    | Switch buffer                       |
 | C-c o h    | Jump to a heading with Consult      |
 | C-c o H    | Jump to an agenda item with Consult |
-| C-c o i    | Clock in                            |
-| C-c o I    | Clock in last                       |
-| C-c o o    | Clock out                           |
-| C-c o C    | Clock cancel                        |
-| C-c o g    | Clock goto                          |
-| C-c o d    | Clock display                       |
 
 ## Prose
 
